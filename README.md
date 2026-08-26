@@ -105,21 +105,21 @@ motto       : "Ship it. Break it. Fix it. Repeat. 🚀"
 
 ## 📌 Featured Projects
 
-<div align="center"> <a href="https://github.com/Hacker3S/devops-internship-projects"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hacker3S&repo=devops-internship-projects&theme=github_dark&border_color=00B4D8&title_color=00B4D8&icon_color=90E0EF&text_color=FFFFFF" alt="DevOps Internship Projects" /> </a> &nbsp; <a href="https://github.com/Hacker3S/dockerized-multi-service-app"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hacker3S&repo=dockerized-multi-service-app&theme=github_dark&border_color=00B4D8&title_color=00B4D8&icon_color=90E0EF&text_color=FFFFFF" alt="Dockerized Multi Service App" /> </a>
+<div align="center"> <a href="https://github.com/Hacker3S/devops-internship-projects"> <img src="https://github-stats-extended.vercel.app/api/pin/?username=Hacker3S&repo=devops-internship-projects&theme=github_dark&border_color=00B4D8&title_color=00B4D8&icon_color=90E0EF&text_color=FFFFFF" alt="DevOps Internship Projects" /> </a> &nbsp; <a href="https://github.com/Hacker3S/dockerized-multi-service-app"> <img src="https://github-stats-extended.vercel.app/api/pin/?username=Hacker3S&repo=dockerized-multi-service-app&theme=github_dark&border_color=00B4D8&title_color=00B4D8&icon_color=90E0EF&text_color=FFFFFF" alt="Dockerized Multi Service App" /> </a>
 
 <br/><br/>
 
-<a href="https://github.com/Hacker3S/kubernetes-production-deployment"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hacker3S&repo=kubernetes-production-deployment&theme=github_dark&border_color=00B4D8&title_color=00B4D8&icon_color=90E0EF&text_color=FFFFFF" alt="Kubernetes Production Deployment" /> </a> &nbsp; <a href="https://github.com/Hacker3S/cicd-docker-pipeline"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Hacker3S&repo=cicd-docker-pipeline&theme=github_dark&border_color=00B4D8&title_color=00B4D8&icon_color=90E0EF&text_color=FFFFFF" alt="CI/CD Docker Pipeline" /> </a> </div>
+<a href="https://github.com/Hacker3S/kubernetes-production-deployment"> <img src="https://github-stats-extended.vercel.app/api/pin/?username=Hacker3S&repo=kubernetes-production-deployment&theme=github_dark&border_color=00B4D8&title_color=00B4D8&icon_color=90E0EF&text_color=FFFFFF" alt="Kubernetes Production Deployment" /> </a> &nbsp; <a href="https://github.com/Hacker3S/cicd-docker-pipeline"> <img src="https://github-stats-extended.vercel.app/api/pin/?username=Hacker3S&repo=cicd-docker-pipeline&theme=github_dark&border_color=00B4D8&title_color=00B4D8&icon_color=90E0EF&text_color=FFFFFF" alt="CI/CD Docker Pipeline" /> </a> </div>
 
 ---
 
 ## 📊 GitHub Stats
 
-<div align="center"> <img src="https://github-readme-stats.vercel.app/api?username=Hacker3S&show_icons=true&theme=github_dark&border_color=00B4D8&title_color=00B4D8&icon_color=90E0EF&text_color=FFFFFF" width="49%" alt="GitHub Stats" />
+<div align="center"> <img src="https://github-stats-extended.vercel.app/api?username=Hacker3S&show_icons=true&theme=github_dark&border_color=00B4D8&title_color=00B4D8&icon_color=90E0EF&text_color=FFFFFF" width="49%" alt="GitHub Stats" />
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hacker3S&layout=compact&theme=github_dark&border_color=00B4D8&title_color=00B4D8&text_color=FFFFFF&langs_count=8" width="49%" alt="Top Languages" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Hacker3S&layout=compact&theme=github_dark&border_color=00B4D8&title_color=00B4D8&text_color=FFFFFF&langs_count=8" width="49%" alt="Top Languages" />
 
 <br/><br/>
 
@@ -129,7 +129,7 @@ motto       : "Ship it. Break it. Fix it. Repeat. 🚀"
 
 ## 🏆 GitHub Trophies
 
-<div align="center"> <img src="https://github-profile-trophy.vercel.app/?username=Hacker3S&theme=darkhub&column=7&margin-w=8&margin-h=8&no-bg=false&no-frame=false" alt="GitHub Trophies" /> </div>
+<div align="center"> <img src="https://trophy.ryglcloud.net/?username=Hacker3S&theme=darkhub&column=7&margin-w=8&margin-h=8&no-bg=false&no-frame=false" alt="GitHub Trophies" /> </div>
 
 ---
 
